@@ -1,1 +1,1 @@
-Numery albumu ktore braly udzial w zadaniu: 76065
+osoby ktore braly udzial w zadaniu: Bartlomiej Pastuszko 76065, Jakub Krawczyk 76516
